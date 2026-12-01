@@ -1,9 +1,5 @@
 nubots/everyone:
-  - "ManBarb"
   - "gmilaGM"
-  - "matteo-crotti"
 
 nubots/mechanics:
-  - "ManBarb"
-  - "gmilaGM"
-  - "matteo-crotti" 
+  - "gmilaGM" 
