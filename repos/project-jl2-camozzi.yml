@@ -26,23 +26,3 @@ project-jl2-camozzi:
   camozzi/crc:
     type: "group"
     permissions: "write"
-
-  aandser:
-    type: "user"
-    permissions: "read"
-
-  AleTarsi:
-    type: "user"
-    permissions: "read"
-
-  matteomastrogiuseppe:
-    type: "user"
-    permissions: "read"
-
-  SimoneCortinovis97:
-    type: "user"
-    permissions: "read"
-
-  STaliani:
-    type: "user"
-    permissions: "read"
